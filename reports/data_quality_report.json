@@ -1,0 +1,8 @@
+{
+    "total_records": 550000,
+    "valid_records": 550000,
+    "rejected_records": 0,
+    "validation_pass_rate": 100.0,
+    "processing_time_seconds": 14.43,
+    "rejection_reasons": {}
+}
